@@ -1,9 +1,8 @@
 import Image from "next/image";
 import { MdLocationPin } from "react-icons/md";
 import { FaTwitter } from "react-icons/fa";
-import { FaLink } from "react-icons/fa6";
+import { IoMdLink } from "react-icons/io";
 import { LuBuilding2 } from "react-icons/lu";
-
 const Biography = ({ data }) => {
   const joinDate = new Date(data.created_at).toLocaleDateString("en-US", {
     day: "numeric",
@@ -85,7 +84,7 @@ const Biography = ({ data }) => {
               <span>{data.twitter_username || "Not available"}</span>
             </div>
             <div className="flex items-center gap-3">
-              <FaLink className="text-gray-700 dark:text-gray-100 text-sm sm:text-base" />
+              <IoMdLink className="text-gray-700 dark:text-gray-100 text-sm sm:text-base" />
               <a
                 href={data.blog || "#"}
                 target="_blank"
@@ -96,7 +95,7 @@ const Biography = ({ data }) => {
               </a>
             </div>
             <div className="flex items-center gap-3">
-              <LuBuilding2 className="text-gray-600 dark:text-gray-100" />
+              <LuBuilding2 className="text-gray-700 dark:text-gray-100" />
               <span>{data.company || "Not available"}</span>
             </div>
           </div>
